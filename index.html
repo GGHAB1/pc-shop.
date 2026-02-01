@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC-shop</title>
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="hero.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header class="flex-btw-cntr">
+        <div class="title">
+            <a href="/index.html" class="flex-btw-cntr">
+                <img src="" alt="" class="logo-image">
+                <h1>PC-SHOP</h1>
+            </a>
+        </div>
+
+        <nav class="nav-bar">
+            <ul class="nav-list flex-btw-cntr">
+                <li><a href="">Каталог</a></li>
+                <li><a href="">Акція</a></li>
+                <li><a href="">Доставка</a></li>
+                <li><a href="">Контакти</a></li>
+            </ul>
+        </nav>
+
+        <div class="contacts">
+            <h3>+380-12-345-6789</h3>
+        </div>
+        <!-- Кнопка для відкриття кошика -->
+<button id="open-cart-btn" class="cart-btn">Кошик 🛒</button>
+
+<!-- Попап кошика -->
+<div id="cart-popup" class="cart-popup">
+  <div class="cart-popup-content">
+    <span id="close-cart-btn" class="close-btn">&times;</span>
+    <h2>Кошик</h2>
+    <div id="cart-items">
+      <p>Ваш кошик порожній</p>
+    </div>
+    <p id="cart-total">Всього: 0 грн</p>
+    <button id="delete-all-btn">Видалити все</button>
+  </div>
+</div>
+
+    </header>
+
+    <main>
+        <div class="hero">
+            <img src="Frame 4.png" width="100%" height="800px" alt="">
+            <div class="text">
+                <h1>Потужні комп’ютери для ігор, роботи та навчання</h1>
+                <h2>Збірка під ключ • Гарантія 12 місяців • Доставка по Україні</h2>
+                <div class="hero-btns">
+                    <a class="primary-btn btn" href="">Обрати комп’ютер</a>
+                    <a class="secondary-btn btn" href="">Отримати консультацію</a>
+                </div>
+            </div>
+        </div>
+
+        <h2>Категорії</h2>
+        <div class="categories flex-btw-cntr">
+            <div class="category"><p>🎮 Ігрові ПК</p></div>
+            <div class="category"><p>💼 Для роботи</p></div>
+            <div class="category"><p>🎥 Для дизайну / монтажу</p></div>
+            <div class="category"><p>🛠️ Під замовлення</p></div>
+        </div>
+        <div class="product-card" data-name="Gaming ПК" data-price="35000">
+            <img src="pc1.png" alt="">
+            <h3>Gaming ПК</h3>
+            <p>Ryzen 5 • RTX 4060 • 16GB</p>
+            <span class="price">35 000 грн</span>
+            <button class="buy-btn">Купити</button>
+        </div>
+        
+
+        <div class="products">
+
+            <div class="product-card" data-name="Workstation PC" data-price="45000">
+                <img src="pc2.png" alt="Workstation ПК">
+                <h3>Workstation PC</h3>
+                <p>CPU: Intel i7 12700<br>GPU: RTX 3060<br>RAM: 32GB</p>
+                <span class="price">45 000 грн</span>
+                <button class="buy-btn">Купити</button>
+            </div>
+        
+            <div class="product-card" data-name="Design PC" data-price="60000">
+                <img src="pc3.png" alt="Design ПК">
+                <h3>Design PC</h3>
+                <p>CPU: Ryzen 9 7900X<br>GPU: RTX 4070<br>RAM: 32GB</p>
+                <span class="price">60 000 грн</span>
+                <button class="buy-btn">Купити</button>
+            </div>
+        
+            <div class="product-card" data-name="Custom PC">
+                <img src="pc4.png" alt="Custom ПК">
+                <h3>Custom PC</h3>
+                <p>CPU: на замовлення<br>GPU: на замовлення<br>RAM: до 64GB</p>
+                <span class="price">Ціна за запитом</span>
+                <button class="buy-btn">Купити</button>
+            </div>
+        
+        </div>
+        
+        <h2>Каталог</h2>
+
+        <div class="products" id="products">
+            <!-- Товар 1 -->
+            <div class="product-card" data-name="Gaming ПК" data-price="35000">
+              <img src="pc1.png" alt="Gaming ПК">
+              <h3>Gaming ПК</h3>
+              <p>Ryzen 5 • RTX 4060 • 16GB</p>
+              <span class="price">35 000 грн</span>
+              <button class="buy-btn">Додати в кошик</button>
+            </div>
+          
+            <!-- Товар 2 -->
+            <div class="product-card" data-name="Work ПК" data-price="45000">
+              <img src="pc2.png" alt="Work ПК">
+              <h3>Work ПК</h3>
+              <p>Intel i7 • RTX 3060 • 32GB</p>
+              <span class="price">45 000 грн</span>
+              <button class="buy-btn">Додати в кошик</button>
+            </div>
+          
+            <!-- Товар 3 -->
+            <div class="product-card" data-name="Design ПК" data-price="60000">
+              <img src="pc3.png" alt="Design ПК">
+              <h3>Design ПК</h3>
+              <p>Ryzen 9 • RTX 4070 • 32GB</p>
+              <span class="price">60 000 грн</span>
+              <button class="buy-btn">Додати в кошик</button>
+            </div>
+          
+            <!-- Товар 4 (hidden) -->
+            <div class="product-card hidden" data-name="Office ПК" data-price="22000">
+              <img src="pc4.png" alt="Office ПК">
+              <h3>Office ПК</h3>
+              <p>Ryzen 3 • Vega • 8GB</p>
+              <span class="price">22 000 грн</span>
+              <button class="buy-btn">Додати в кошик</button>
+            </div>
+          
+            <!-- Товар 5 (hidden) -->
+            <div class="product-card hidden" data-name="Ultra Gaming" data-price="120000">
+              <img src="pc5.png" alt="Ultra Gaming">
+              <h3>Ultra Gaming</h3>
+              <p>i9 • RTX 4090 • 64GB</p>
+              <span class="price">120 000 грн</span>
+              <button class="buy-btn">Додати в кошик</button>
+            </div>
+          </div>
+          
+          <!-- Кнопка "Показати більше" -->
+          <button id="show-more-btn" class="show-more-btn">Показати більше</button>
+          
+
+
+        <div class="slider"></div>
+
+        <h2>Наші переваги</h2>
+        <div class="advantages flex-btw-cntr">
+            <div class="advantage">
+                <img src="" alt="">
+                <h3> Гарантія 12-24 місяців</h3>
+                <p>Офіційна гарантія на всі комп’ютери та комплектуючі.</p>
+            </div>
+            <div class="advantage">
+                <img src="" alt="">
+                <h3>Перевірка перед відправкою</h3>
+                <p>Кожен ПК тестується на стабільність і продуктивність.</p>
+            </div>
+            <div class="advantage">
+                <img src="" alt="">
+                <h3>Швидка доставка</h3>
+                <p>Відправляємо по Україні 1–3 дні після замовлення.</p>
+            </div>
+            <div class="advantage">
+                <img src="" alt="">
+                <h3>Зручна оплата</h3>
+                <p>Картка, післяплата, оплата частинами.</p>
+            </div>
+            <div class="advantage">
+                <img src="" alt="">
+                <h3>Професійна консультація</h3>
+                <p>Допоможемо підібрати комп’ютер під ваші задачі.</p>
+            </div>
+            <div class="advantage">
+                <img src="" alt="">
+                <h3>Підтримка після покупки</h3>
+                <p>Залишаємося на зв’язку, якщо виникнуть питання.</p>
+            </div>
+        </div>
+        <div class="rate"> 
+            <h2>Залишити відгук</h2>
+
+                <div class="review-form">
+                <input type="text" id="name" placeholder="Ваше ім’я">
+                
+                <select id="rating">
+                    <option value="5">⭐⭐⭐⭐⭐</option>
+                    <option value="4">⭐⭐⭐⭐</option>
+                    <option value="3">⭐⭐⭐</option>
+                    <option value="2">⭐⭐</option>
+                    <option value="1">⭐</option>
+                </select>
+
+                        <textarea id="message" placeholder="Ваш відгук..."></textarea>
+
+                        <button onclick="addReview()">Надіслати</button>
+                        </div>
+
+                        <h2>Відгуки</h2>
+                        <div class="reviews" id="reviews"></div>
+                        <script>
+            function addReview() {
+            const name = document.getElementById("name").value;
+            const rating = document.getElementById("rating").value;
+            const message = document.getElementById("message").value;
+            const reviews = document.getElementById("reviews");
+
+            if (name === "" || message === "") {
+                alert("Заповніть всі поля!");
+                return;
+            }
+
+            let stars = "⭐".repeat(rating);
+
+            const div = document.createElement("div");
+            div.className = "review-card";
+            div.innerHTML = `
+                <p>${stars} ${message}</p>
+                <span>— ${name}</span>
+            `;
+
+            reviews.prepend(div);
+
+            // очистка форми
+            document.getElementById("name").value = "";
+            document.getElementById("message").value = "";
+            }
+            </script>
+        </div>
+
+    </main>
+
+    <footer>
+        <p class="footer-p">&copy; Всі права захищені</p>
+          <div class="footer-contacts">
+            <p>© 2026 PC-SHOP</p>
+            <p>Тел: +380-12-345-6789</p>
+            <p>Email: pcshop@gmail.com</p>
+          </div>
+    </footer>
+</body>
+</html>

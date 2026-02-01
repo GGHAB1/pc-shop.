@@ -1,0 +1,22 @@
+header{
+    background-color: black;
+    padding: 20px 75px;
+
+}
+
+.nav-bar{
+    width: 50vw;
+
+}
+.title h1{
+    color: red;
+    font-size: 2.5em;
+}
+
+header a, header h3{
+    text-decoration: none;
+    color: white;
+}
+header h3{
+    font-size: 1.3em;
+}
